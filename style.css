@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🔹 Body */
+body {
+  margin: 0;
+  background-image: url("doctor.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+}
+
+/* 🔹 NAVBAR */
+nav {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 18px;
+  gap: 15px;
+}
+
+/* 🔹 HEADINGS */
+h2 {
+  text-align: center;
+  color: brown;
+  margin: 10px 0;
+  font-size: 40px;
+}
+
+/* 🔹 PARAGRAPH */
+p {
+  text-align: center;
+  color: rgb(15, 15, 201);
+  font-size: 18px;
+  margin: 10px;
+}
+
+/* 🔹 BUTTON */
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  border-radius: 40px;
+  border: none;
+  background: white;
+  color: blueviolet;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkblue;
+  color: white;
+}
+
+/* 🔹 CENTER DIV */
+div {
+  display: flex;
+  justify-content: center;
+}
+
+/* 🔹 SERVICES */
+.services {
+  padding: 50px 20px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.services h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* 🔹 SERVICE BOX */
+.service-box {
+  display: inline-block;
+  width: 250px;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 20px;
+  
+}
+
+/* 🔹 CONTACT */
+.contact {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.contact p {
+  color: rgb(239, 65, 94);
+}
+
+/* 🔹 FOOTER */
+footer {
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: rgb(222, 26, 114);
+}
+
+/* 🔹 POPUP */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: 10% auto;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* 🔹 RESPONSIVE (MOBILE) */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+    font-size: 16px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .service-box {
+    width: 90%;
+    display: block;
+    margin: 10px auto;
+  }
+
+  button {
+    width: 80%;
+    font-size: 16px;
+  }
+
+  .popup-content {
+    width: 90%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
